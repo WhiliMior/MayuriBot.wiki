@@ -28,9 +28,9 @@
 # Timeline Bot配置
 ## 1. 下载代码到本地
 代码有两种下载方式：
-### 1. 直接下载
+> ### 1. 直接下载
 在本页面的首页，点击右上角的code，点击download zip。将下载下来的压缩包放到另一个与`MCL Installer`不同的文件夹中并解压。
-### 2. 使用Git克隆
+> ### 2. 使用Git克隆
 ```
 git clone https://github.com/WhiliMior/Timeline_Mirai_Ariadne.git
 cd Timeline_Mirai_Ariadne
