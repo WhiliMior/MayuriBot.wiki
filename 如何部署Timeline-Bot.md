@@ -41,7 +41,10 @@ cd Timeline_Mirai_Ariadne
 poetry install
 ```
 ## 2. 设置config.yml
-在Timeline_Mirai_Ariadne路径内，您可以找到一个config.yml。请打开并编辑它：将最后一行的qq后的数字替换为您在`mirai`中进行登录的qq号。随后，复制该文件，并前往`mirai`的文件夹内，找到路径`config\net.mamoe.mirai-api-http`，粘贴之前的config.yml并覆盖。完成后，请打开编辑它，删除最后一行的qq即可。
+在Timeline_Mirai_Ariadne路径内，您可以找到一个config.yml。  
+请打开并编辑它：将最后一行的qq后的数字替换为您在`mirai`中进行登录的qq号。  
+随后，复制该文件，并前往`mirai`的文件夹内，找到路径`config\net.mamoe.mirai-api-http`，粘贴之前的config.yml并覆盖。  
+完成后，请打开编辑它，删除最后一行的qq即可。
 
 ***
 # 启动Timeline Bot
